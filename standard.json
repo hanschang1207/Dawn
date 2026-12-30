@@ -1,0 +1,2247 @@
+[
+  {
+    "build": "原組強化",
+    "N": 300,
+    "hard": false,
+    "wins": 51,
+    "winPct": 17,
+    "winHP": 38.05882352941177,
+    "meanTurns": 67.47,
+    "winTurns": 71.56862745098039,
+    "rooms": [
+      {
+        "room": 1,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 2,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 3,
+        "entered": 300,
+        "deaths": 2,
+        "deathPct": 0.67
+      },
+      {
+        "room": 4,
+        "entered": 298,
+        "deaths": 60,
+        "deathPct": 20.13
+      },
+      {
+        "room": 5,
+        "entered": 238,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 6,
+        "entered": 238,
+        "deaths": 1,
+        "deathPct": 0.42
+      },
+      {
+        "room": 7,
+        "entered": 237,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 8,
+        "entered": 237,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 9,
+        "entered": 237,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 10,
+        "entered": 237,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 11,
+        "entered": 237,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 12,
+        "entered": 237,
+        "deaths": 186,
+        "deathPct": 78.48
+      }
+    ],
+    "cards": [
+      {
+        "id": 0,
+        "name": "光子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 17
+      },
+      {
+        "id": 1,
+        "name": "暗影球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 17
+      },
+      {
+        "id": 2,
+        "name": "法術格擋",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 17
+      },
+      {
+        "id": 3,
+        "name": "形塑光陰",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 4,
+        "name": "術法展開",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 17
+      },
+      {
+        "id": 5,
+        "name": "實體化・粒子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 17
+      },
+      {
+        "id": 6,
+        "name": "實體化・元素盾",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 17
+      },
+      {
+        "id": 7,
+        "name": "法杖敲擊",
+        "obtained": 300,
+        "seen": 297,
+        "used": 295,
+        "wins": 51,
+        "acquirePct": 100,
+        "usePct": 99.33,
+        "winPct": 17
+      },
+      {
+        "id": 8,
+        "name": "生成・粒子球陣",
+        "obtained": 74,
+        "seen": 74,
+        "used": 74,
+        "wins": 27,
+        "acquirePct": 24.67,
+        "usePct": 100,
+        "winPct": 36.49
+      },
+      {
+        "id": 9,
+        "name": "混沌球",
+        "obtained": 166,
+        "seen": 166,
+        "used": 166,
+        "wins": 35,
+        "acquirePct": 55.33,
+        "usePct": 100,
+        "winPct": 21.08
+      },
+      {
+        "id": 10,
+        "name": "緊急生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 11,
+        "name": "超限生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 12,
+        "name": "厄運",
+        "obtained": 0,
+        "seen": 142,
+        "used": 142,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 100,
+        "winPct": null
+      },
+      {
+        "id": 13,
+        "name": "秘儀・晝夜虛界",
+        "obtained": 65,
+        "seen": 65,
+        "used": 65,
+        "wins": 30,
+        "acquirePct": 21.67,
+        "usePct": 100,
+        "winPct": 46.15
+      },
+      {
+        "id": 14,
+        "name": "快速詠唱",
+        "obtained": 186,
+        "seen": 186,
+        "used": 178,
+        "wins": 32,
+        "acquirePct": 62,
+        "usePct": 95.7,
+        "winPct": 17.2
+      },
+      {
+        "id": 15,
+        "name": "冥想",
+        "obtained": 110,
+        "seen": 110,
+        "used": 110,
+        "wins": 23,
+        "acquirePct": 36.67,
+        "usePct": 100,
+        "winPct": 20.91
+      },
+      {
+        "id": 16,
+        "name": "形塑加固・光",
+        "obtained": 170,
+        "seen": 170,
+        "used": 92,
+        "wins": 32,
+        "acquirePct": 56.67,
+        "usePct": 54.12,
+        "winPct": 18.82
+      },
+      {
+        "id": 17,
+        "name": "形塑加固・暗",
+        "obtained": 164,
+        "seen": 164,
+        "used": 90,
+        "wins": 28,
+        "acquirePct": 54.67,
+        "usePct": 54.88,
+        "winPct": 17.07
+      },
+      {
+        "id": 18,
+        "name": "疾光錐",
+        "obtained": 0,
+        "seen": 89,
+        "used": 88,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 98.88,
+        "winPct": null
+      },
+      {
+        "id": 19,
+        "name": "疾影錐",
+        "obtained": 0,
+        "seen": 88,
+        "used": 88,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 100,
+        "winPct": null
+      },
+      {
+        "id": 20,
+        "name": "智力抵押手環",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 21,
+        "name": "狐狸拳！",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 22,
+        "name": "物理超度！",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 23,
+        "name": "法杖格擋",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 24,
+        "name": "引魔敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 25,
+        "name": "魔力纏繞",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 26,
+        "name": "術式逆轉",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 27,
+        "name": "秘術・魔引擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 28,
+        "name": "術式重構",
+        "obtained": 85,
+        "seen": 85,
+        "used": 83,
+        "wins": 16,
+        "acquirePct": 28.33,
+        "usePct": 97.65,
+        "winPct": 18.82
+      },
+      {
+        "id": 29,
+        "name": "術式準備",
+        "obtained": 129,
+        "seen": 129,
+        "used": 128,
+        "wins": 19,
+        "acquirePct": 43,
+        "usePct": 99.22,
+        "winPct": 14.73
+      },
+      {
+        "id": 30,
+        "name": "秘術・星空推演",
+        "obtained": 46,
+        "seen": 46,
+        "used": 46,
+        "wins": 9,
+        "acquirePct": 15.33,
+        "usePct": 100,
+        "winPct": 19.57
+      },
+      {
+        "id": 31,
+        "name": "光瀑",
+        "obtained": 129,
+        "seen": 129,
+        "used": 129,
+        "wins": 21,
+        "acquirePct": 43,
+        "usePct": 100,
+        "winPct": 16.28
+      },
+      {
+        "id": 32,
+        "name": "夜雨",
+        "obtained": 129,
+        "seen": 129,
+        "used": 129,
+        "wins": 22,
+        "acquirePct": 43,
+        "usePct": 100,
+        "winPct": 17.05
+      }
+    ]
+  },
+  {
+    "build": "強化",
+    "N": 300,
+    "hard": false,
+    "wins": 67,
+    "winPct": 22.33,
+    "winHP": 45.91044776119403,
+    "meanTurns": 87.82,
+    "winTurns": 89.16417910447761,
+    "rooms": [
+      {
+        "room": 1,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 2,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 3,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 4,
+        "entered": 300,
+        "deaths": 9,
+        "deathPct": 3
+      },
+      {
+        "room": 5,
+        "entered": 291,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 6,
+        "entered": 291,
+        "deaths": 1,
+        "deathPct": 0.34
+      },
+      {
+        "room": 7,
+        "entered": 290,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 8,
+        "entered": 290,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 9,
+        "entered": 290,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 10,
+        "entered": 290,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 11,
+        "entered": 290,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 12,
+        "entered": 290,
+        "deaths": 223,
+        "deathPct": 76.9
+      }
+    ],
+    "cards": [
+      {
+        "id": 0,
+        "name": "光子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 1,
+        "name": "暗影球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 2,
+        "name": "法術格擋",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 3,
+        "name": "形塑光陰",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 4,
+        "name": "術法展開",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 5,
+        "name": "實體化・粒子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 6,
+        "name": "實體化・元素盾",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 7,
+        "name": "法杖敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 8,
+        "name": "生成・粒子球陣",
+        "obtained": 72,
+        "seen": 72,
+        "used": 72,
+        "wins": 23,
+        "acquirePct": 24,
+        "usePct": 100,
+        "winPct": 31.94
+      },
+      {
+        "id": 9,
+        "name": "混沌球",
+        "obtained": 181,
+        "seen": 181,
+        "used": 181,
+        "wins": 43,
+        "acquirePct": 60.33,
+        "usePct": 100,
+        "winPct": 23.76
+      },
+      {
+        "id": 10,
+        "name": "緊急生成",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 67,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 22.33
+      },
+      {
+        "id": 11,
+        "name": "超限生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 12,
+        "name": "厄運",
+        "obtained": 0,
+        "seen": 158,
+        "used": 158,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 100,
+        "winPct": null
+      },
+      {
+        "id": 13,
+        "name": "秘儀・晝夜虛界",
+        "obtained": 75,
+        "seen": 75,
+        "used": 75,
+        "wins": 40,
+        "acquirePct": 25,
+        "usePct": 100,
+        "winPct": 53.33
+      },
+      {
+        "id": 14,
+        "name": "快速詠唱",
+        "obtained": 207,
+        "seen": 207,
+        "used": 203,
+        "wins": 46,
+        "acquirePct": 69,
+        "usePct": 98.07,
+        "winPct": 22.22
+      },
+      {
+        "id": 15,
+        "name": "冥想",
+        "obtained": 124,
+        "seen": 124,
+        "used": 123,
+        "wins": 22,
+        "acquirePct": 41.33,
+        "usePct": 99.19,
+        "winPct": 17.74
+      },
+      {
+        "id": 16,
+        "name": "形塑加固・光",
+        "obtained": 187,
+        "seen": 187,
+        "used": 108,
+        "wins": 41,
+        "acquirePct": 62.33,
+        "usePct": 57.75,
+        "winPct": 21.93
+      },
+      {
+        "id": 17,
+        "name": "形塑加固・暗",
+        "obtained": 197,
+        "seen": 197,
+        "used": 102,
+        "wins": 32,
+        "acquirePct": 65.67,
+        "usePct": 51.78,
+        "winPct": 16.24
+      },
+      {
+        "id": 18,
+        "name": "疾光錐",
+        "obtained": 0,
+        "seen": 106,
+        "used": 106,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 100,
+        "winPct": null
+      },
+      {
+        "id": 19,
+        "name": "疾影錐",
+        "obtained": 0,
+        "seen": 100,
+        "used": 99,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 99,
+        "winPct": null
+      },
+      {
+        "id": 20,
+        "name": "智力抵押手環",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 21,
+        "name": "狐狸拳！",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 22,
+        "name": "物理超度！",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 23,
+        "name": "法杖格擋",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 24,
+        "name": "引魔敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 25,
+        "name": "魔力纏繞",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 26,
+        "name": "術式逆轉",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 27,
+        "name": "秘術・魔引擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 28,
+        "name": "術式重構",
+        "obtained": 84,
+        "seen": 84,
+        "used": 80,
+        "wins": 19,
+        "acquirePct": 28,
+        "usePct": 95.24,
+        "winPct": 22.62
+      },
+      {
+        "id": 29,
+        "name": "術式準備",
+        "obtained": 132,
+        "seen": 132,
+        "used": 131,
+        "wins": 25,
+        "acquirePct": 44,
+        "usePct": 99.24,
+        "winPct": 18.94
+      },
+      {
+        "id": 30,
+        "name": "秘術・星空推演",
+        "obtained": 51,
+        "seen": 51,
+        "used": 50,
+        "wins": 11,
+        "acquirePct": 17,
+        "usePct": 98.04,
+        "winPct": 21.57
+      },
+      {
+        "id": 31,
+        "name": "光瀑",
+        "obtained": 172,
+        "seen": 172,
+        "used": 172,
+        "wins": 31,
+        "acquirePct": 57.33,
+        "usePct": 100,
+        "winPct": 18.02
+      },
+      {
+        "id": 32,
+        "name": "夜雨",
+        "obtained": 154,
+        "seen": 154,
+        "used": 154,
+        "wins": 30,
+        "acquirePct": 51.33,
+        "usePct": 100,
+        "winPct": 19.48
+      }
+    ]
+  },
+  {
+    "build": "連擊",
+    "N": 300,
+    "hard": false,
+    "wins": 183,
+    "winPct": 61,
+    "winHP": 42.950819672131146,
+    "meanTurns": 66.00666666666666,
+    "winTurns": 64.01092896174863,
+    "rooms": [
+      {
+        "room": 1,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 2,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 3,
+        "entered": 300,
+        "deaths": 1,
+        "deathPct": 0.33
+      },
+      {
+        "room": 4,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 5,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 6,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 7,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 8,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 9,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 10,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 11,
+        "entered": 299,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 12,
+        "entered": 299,
+        "deaths": 116,
+        "deathPct": 38.8
+      }
+    ],
+    "cards": [
+      {
+        "id": 0,
+        "name": "光子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 1,
+        "name": "暗影球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 2,
+        "name": "法術格擋",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 3,
+        "name": "形塑光陰",
+        "obtained": 268,
+        "seen": 268,
+        "used": 268,
+        "wins": 168,
+        "acquirePct": 89.33,
+        "usePct": 100,
+        "winPct": 62.69
+      },
+      {
+        "id": 4,
+        "name": "術法展開",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 5,
+        "name": "實體化・粒子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 6,
+        "name": "實體化・元素盾",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 7,
+        "name": "法杖敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 8,
+        "name": "生成・粒子球陣",
+        "obtained": 99,
+        "seen": 99,
+        "used": 99,
+        "wins": 77,
+        "acquirePct": 33,
+        "usePct": 100,
+        "winPct": 77.78
+      },
+      {
+        "id": 9,
+        "name": "混沌球",
+        "obtained": 184,
+        "seen": 184,
+        "used": 184,
+        "wins": 109,
+        "acquirePct": 61.33,
+        "usePct": 100,
+        "winPct": 59.24
+      },
+      {
+        "id": 10,
+        "name": "緊急生成",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 183,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 61
+      },
+      {
+        "id": 11,
+        "name": "超限生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 12,
+        "name": "厄運",
+        "obtained": 0,
+        "seen": 145,
+        "used": 143,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 98.62,
+        "winPct": null
+      },
+      {
+        "id": 13,
+        "name": "秘儀・晝夜虛界",
+        "obtained": 70,
+        "seen": 70,
+        "used": 70,
+        "wins": 57,
+        "acquirePct": 23.33,
+        "usePct": 100,
+        "winPct": 81.43
+      },
+      {
+        "id": 14,
+        "name": "快速詠唱",
+        "obtained": 199,
+        "seen": 199,
+        "used": 182,
+        "wins": 117,
+        "acquirePct": 66.33,
+        "usePct": 91.46,
+        "winPct": 58.79
+      },
+      {
+        "id": 15,
+        "name": "冥想",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 16,
+        "name": "形塑加固・光",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 17,
+        "name": "形塑加固・暗",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 18,
+        "name": "疾光錐",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 19,
+        "name": "疾影錐",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 20,
+        "name": "智力抵押手環",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 21,
+        "name": "狐狸拳！",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 22,
+        "name": "物理超度！",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 23,
+        "name": "法杖格擋",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 24,
+        "name": "引魔敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 25,
+        "name": "魔力纏繞",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 26,
+        "name": "術式逆轉",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 27,
+        "name": "秘術・魔引擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 28,
+        "name": "術式重構",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 29,
+        "name": "術式準備",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 30,
+        "name": "秘術・星空推演",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 31,
+        "name": "光瀑",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 32,
+        "name": "夜雨",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      }
+    ]
+  },
+  {
+    "build": "原組近戰",
+    "N": 300,
+    "hard": false,
+    "wins": 45,
+    "winPct": 15,
+    "winHP": 30.644444444444446,
+    "meanTurns": 62.69,
+    "winTurns": 60.111111111111114,
+    "rooms": [
+      {
+        "room": 1,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 2,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 3,
+        "entered": 300,
+        "deaths": 1,
+        "deathPct": 0.33
+      },
+      {
+        "room": 4,
+        "entered": 299,
+        "deaths": 63,
+        "deathPct": 21.07
+      },
+      {
+        "room": 5,
+        "entered": 236,
+        "deaths": 3,
+        "deathPct": 1.27
+      },
+      {
+        "room": 6,
+        "entered": 233,
+        "deaths": 2,
+        "deathPct": 0.86
+      },
+      {
+        "room": 7,
+        "entered": 231,
+        "deaths": 1,
+        "deathPct": 0.43
+      },
+      {
+        "room": 8,
+        "entered": 230,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 9,
+        "entered": 230,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 10,
+        "entered": 230,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 11,
+        "entered": 230,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 12,
+        "entered": 230,
+        "deaths": 185,
+        "deathPct": 80.43
+      }
+    ],
+    "cards": [
+      {
+        "id": 0,
+        "name": "光子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 1,
+        "name": "暗影球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 2,
+        "name": "法術格擋",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 3,
+        "name": "形塑光陰",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 4,
+        "name": "術法展開",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 5,
+        "name": "實體化・粒子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 6,
+        "name": "實體化・元素盾",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 7,
+        "name": "法杖敲擊",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 45,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 15
+      },
+      {
+        "id": 8,
+        "name": "生成・粒子球陣",
+        "obtained": 66,
+        "seen": 66,
+        "used": 66,
+        "wins": 10,
+        "acquirePct": 22,
+        "usePct": 100,
+        "winPct": 15.15
+      },
+      {
+        "id": 9,
+        "name": "混沌球",
+        "obtained": 118,
+        "seen": 118,
+        "used": 118,
+        "wins": 22,
+        "acquirePct": 39.33,
+        "usePct": 100,
+        "winPct": 18.64
+      },
+      {
+        "id": 10,
+        "name": "緊急生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 11,
+        "name": "超限生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 12,
+        "name": "厄運",
+        "obtained": 0,
+        "seen": 156,
+        "used": 156,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 100,
+        "winPct": null
+      },
+      {
+        "id": 13,
+        "name": "秘儀・晝夜虛界",
+        "obtained": 52,
+        "seen": 52,
+        "used": 52,
+        "wins": 13,
+        "acquirePct": 17.33,
+        "usePct": 100,
+        "winPct": 25
+      },
+      {
+        "id": 14,
+        "name": "快速詠唱",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 15,
+        "name": "冥想",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 16,
+        "name": "形塑加固・光",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 17,
+        "name": "形塑加固・暗",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 18,
+        "name": "疾光錐",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 19,
+        "name": "疾影錐",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 20,
+        "name": "智力抵押手環",
+        "obtained": 172,
+        "seen": 172,
+        "used": 172,
+        "wins": 41,
+        "acquirePct": 57.33,
+        "usePct": 100,
+        "winPct": 23.84
+      },
+      {
+        "id": 21,
+        "name": "狐狸拳！",
+        "obtained": 219,
+        "seen": 219,
+        "used": 219,
+        "wins": 30,
+        "acquirePct": 73,
+        "usePct": 100,
+        "winPct": 13.7
+      },
+      {
+        "id": 22,
+        "name": "物理超度！",
+        "obtained": 180,
+        "seen": 180,
+        "used": 172,
+        "wins": 44,
+        "acquirePct": 60,
+        "usePct": 95.56,
+        "winPct": 24.44
+      },
+      {
+        "id": 23,
+        "name": "法杖格擋",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 24,
+        "name": "引魔敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 25,
+        "name": "魔力纏繞",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 26,
+        "name": "術式逆轉",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 27,
+        "name": "秘術・魔引擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 28,
+        "name": "術式重構",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 29,
+        "name": "術式準備",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 30,
+        "name": "秘術・星空推演",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 31,
+        "name": "光瀑",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 32,
+        "name": "夜雨",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      }
+    ]
+  },
+  {
+    "build": "魔杖",
+    "N": 300,
+    "hard": false,
+    "wins": 86,
+    "winPct": 28.67,
+    "winHP": 28.91860465116279,
+    "meanTurns": 47.623333333333335,
+    "winTurns": 46.13953488372093,
+    "rooms": [
+      {
+        "room": 1,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 2,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 3,
+        "entered": 300,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 4,
+        "entered": 300,
+        "deaths": 7,
+        "deathPct": 2.33
+      },
+      {
+        "room": 5,
+        "entered": 293,
+        "deaths": 1,
+        "deathPct": 0.34
+      },
+      {
+        "room": 6,
+        "entered": 292,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 7,
+        "entered": 292,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 8,
+        "entered": 292,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 9,
+        "entered": 292,
+        "deaths": 1,
+        "deathPct": 0.34
+      },
+      {
+        "room": 10,
+        "entered": 291,
+        "deaths": 2,
+        "deathPct": 0.69
+      },
+      {
+        "room": 11,
+        "entered": 289,
+        "deaths": 0,
+        "deathPct": 0
+      },
+      {
+        "room": 12,
+        "entered": 289,
+        "deaths": 203,
+        "deathPct": 70.24
+      }
+    ],
+    "cards": [
+      {
+        "id": 0,
+        "name": "光子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 1,
+        "name": "暗影球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 2,
+        "name": "法術格擋",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 3,
+        "name": "形塑光陰",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 4,
+        "name": "術法展開",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 5,
+        "name": "實體化・粒子球",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 6,
+        "name": "實體化・元素盾",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 7,
+        "name": "法杖敲擊",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 8,
+        "name": "生成・粒子球陣",
+        "obtained": 64,
+        "seen": 64,
+        "used": 64,
+        "wins": 12,
+        "acquirePct": 21.33,
+        "usePct": 100,
+        "winPct": 18.75
+      },
+      {
+        "id": 9,
+        "name": "混沌球",
+        "obtained": 95,
+        "seen": 95,
+        "used": 95,
+        "wins": 24,
+        "acquirePct": 31.67,
+        "usePct": 100,
+        "winPct": 25.26
+      },
+      {
+        "id": 10,
+        "name": "緊急生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 11,
+        "name": "超限生成",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 12,
+        "name": "厄運",
+        "obtained": 0,
+        "seen": 151,
+        "used": 151,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": 100,
+        "winPct": null
+      },
+      {
+        "id": 13,
+        "name": "秘儀・晝夜虛界",
+        "obtained": 57,
+        "seen": 57,
+        "used": 57,
+        "wins": 24,
+        "acquirePct": 19,
+        "usePct": 100,
+        "winPct": 42.11
+      },
+      {
+        "id": 14,
+        "name": "快速詠唱",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 15,
+        "name": "冥想",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 16,
+        "name": "形塑加固・光",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 17,
+        "name": "形塑加固・暗",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 18,
+        "name": "疾光錐",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 19,
+        "name": "疾影錐",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 20,
+        "name": "智力抵押手環",
+        "obtained": 176,
+        "seen": 176,
+        "used": 176,
+        "wins": 57,
+        "acquirePct": 58.67,
+        "usePct": 100,
+        "winPct": 32.39
+      },
+      {
+        "id": 21,
+        "name": "狐狸拳！",
+        "obtained": 206,
+        "seen": 206,
+        "used": 206,
+        "wins": 63,
+        "acquirePct": 68.67,
+        "usePct": 100,
+        "winPct": 30.58
+      },
+      {
+        "id": 22,
+        "name": "物理超度！",
+        "obtained": 172,
+        "seen": 172,
+        "used": 170,
+        "wins": 58,
+        "acquirePct": 57.33,
+        "usePct": 98.84,
+        "winPct": 33.72
+      },
+      {
+        "id": 23,
+        "name": "法杖格擋",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 24,
+        "name": "引魔敲擊",
+        "obtained": 300,
+        "seen": 300,
+        "used": 300,
+        "wins": 86,
+        "acquirePct": 100,
+        "usePct": 100,
+        "winPct": 28.67
+      },
+      {
+        "id": 25,
+        "name": "魔力纏繞",
+        "obtained": 224,
+        "seen": 224,
+        "used": 224,
+        "wins": 63,
+        "acquirePct": 74.67,
+        "usePct": 100,
+        "winPct": 28.13
+      },
+      {
+        "id": 26,
+        "name": "術式逆轉",
+        "obtained": 149,
+        "seen": 149,
+        "used": 112,
+        "wins": 23,
+        "acquirePct": 49.67,
+        "usePct": 75.17,
+        "winPct": 15.44
+      },
+      {
+        "id": 27,
+        "name": "秘術・魔引擊",
+        "obtained": 87,
+        "seen": 87,
+        "used": 87,
+        "wins": 29,
+        "acquirePct": 29,
+        "usePct": 100,
+        "winPct": 33.33
+      },
+      {
+        "id": 28,
+        "name": "術式重構",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 29,
+        "name": "術式準備",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 30,
+        "name": "秘術・星空推演",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 31,
+        "name": "光瀑",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      },
+      {
+        "id": 32,
+        "name": "夜雨",
+        "obtained": 0,
+        "seen": 0,
+        "used": 0,
+        "wins": 0,
+        "acquirePct": 0,
+        "usePct": null,
+        "winPct": null
+      }
+    ]
+  }
+]

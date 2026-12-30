@@ -1,0 +1,95 @@
+<!doctype html><html lang="zh-Hant"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>曦色異譚 0.7.3 神社篇 · 被遺忘的神社</title>
+<style>
+#scenery{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;object-fit:cover;object-position:left center}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#203955,#090d1c 78%);color:#edf4ff;font:15px/1.5 system-ui;min-height:100vh}main{max-width:min(1300px,150vh);margin:auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:9px 1.5%;flex-wrap:wrap}strong,h2,b{color:#ffe2a0}strong,h2{font: bold 22px serif;letter-spacing:4px}button{font:inherit;cursor:pointer;border:1px solid #566685;background:#162138;color:inherit;padding:7px 12px;border-radius:7px;touch-action:manipulation}button:hover,.pick{border-color:#ffe29d;box-shadow:0 0 14px #ffda7644}button:disabled{opacity:.45;cursor:default}.gold{background:#ffdb94;color:#231d26;font-weight:bold}section{position:relative;aspect-ratio:2.5;background:#0c1f3d;box-shadow:inset 0 -30px 40px #03091699;border-block:1px solid #b79761}
+.foe{position:absolute;top:14%;width:23%;height:82%;border:0;background:none;padding:0;display:flex;align-items:center;flex-direction:column;justify-content:end}.foe img{width:85%;height:64%;object-fit:contain;filter:hue-rotate(var(--h)) drop-shadow(0 8px 5px #0008);animation:float 3s infinite alternate ease-in-out}.foe:hover,.target{background:radial-gradient(#ffce7055,transparent 70%);box-shadow:none}.intent,.hp{display:block;background:#0a1125ed;border:1px solid #927e63;border-radius:7px;padding:3px 10px}.intent{color:#ffb8ae}.hp{width:94%;max-width:205px}.bar{display:block;background:#442134;margin:4px 0;border-radius:4px;overflow:hidden;height:6px}.bar i{display:block;background:linear-gradient(90deg,#ce4766,#ff9473);height:100%}
+#hero{position:absolute;bottom:3%;left:2%;width:33%;max-width:310px}nav{background:#121d34;border-bottom:1px solid #354562}#hint{text-align:center;color:#ffdf9a;flex:1}#cards{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;padding:12px 5px}.card{width:min(18.8%,165px);padding:7px 4px;background:radial-gradient(ellipse at 50% 29%,color-mix(in srgb,var(--c) 30%,#142136),#10172c 75%);border:1px solid var(--c);box-shadow:inset 0 0 0 3px #0d1426,inset 0 0 0 4px #ffffff30;position:relative;transition:.15s;min-height:158px}.card:hover,.card.pick{transform:translateY(-5px);box-shadow:0 0 15px var(--c)}.card em{position:absolute;top:6px;left:6px;background:#122039;border:1px solid var(--c);border-radius:50%;font:bold 18px/26px serif;width:28px}.card span{display:block;font:42px/55px serif;color:var(--c);text-shadow:0 0 16px var(--c)}.card b{color:var(--c);font: bold clamp(13px,1.35vw,17px) serif}.card small{display:block;padding:6px 3px;min-height:46px}footer{color:#abbcd8;font-size:13px;justify-content:center}dialog{background:#111d34;color:white;border:1px solid #bca577;border-radius:16px;width:min(520px,94vw);padding:24px}dialog::backdrop{background:#03071ac9}dialog button{margin:4px}#ap{color:#81eaff;font-weight:700}.burst{position:absolute;top:48%;pointer-events:none;font:bold 40px serif;text-shadow:0 0 9px #f04;animation:rise .85s forwards}@keyframes float{to{transform:translateY(-5%)}}@keyframes rise{to{transform:translateY(-65px);opacity:0}}
+@media(max-width:760px){body{font-size:12px}strong{font-size:16px}button{padding:5px}section{min-height:190px}.foe{width:26%;top:5%;height:93%}.foe img{height:53%}.hp,.intent{padding:2px;font-size:11px}.card{width:18.7%;min-height:134px}.card span{font-size:28px;line-height:46px}.card em{font-size:12px;width:19px;line-height:18px;left:2px;top:2px}#cards{gap:4px}.card small{padding:4px 0;font-size:11px}#hero{width:40%}#hint{flex-basis:100%;order:3}}
+.spell{position:absolute;pointer-events:none;top:49%;width:3%;aspect-ratio:1;border-radius:50%;background:white;box-shadow:0 0 14px 8px currentColor,0 0 45px 18px currentColor;animation:cast .5s forwards}@keyframes cast{0%{left:30%;top:31%;transform:scale(.3)}70%{transform:scale(1)}100%{transform:scale(3);opacity:0}}
+dialog{width:min(650px,96vw);background:linear-gradient(145deg,#1b2d47,#0b1022);max-height:92dvh}dialog h2{margin:0 0 14px}dialog small{color:#c6d4ed}dialog .line{display:block;width:98%;text-align:left;padding:12px;margin:8px 0}dialog .line b{float:right}dialog .line:hover{background:#283957}.journey{background:#0b1528;border-left:2px solid #d6b26b;padding:10px;margin:12px 0;color:#b9d1ee}.row{display:flex;justify-content:space-between;flex-wrap:wrap;align-items:center}details{margin:10px 0}summary{cursor:pointer;color:#afdaff}dialog::backdrop{background:#04081991}dialog{box-shadow:0 15px 60px #030611cc}body:has(dialog[open]){overflow:hidden}
+[hidden]{display:none!important}
+#atlas{min-height:100vh;background:12% center/cover fixed;}#atlas::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06102445,#071326ab 45%,#091225e6);pointer-events:none}.guide{position:relative}#atlas{position:relative;display:grid;grid-template-columns:minmax(300px,34%) 1fr;align-items:center;padding:2vh 4vw;gap:4vw}
+.guide{background:#081427ec;border:1px solid #ad9364;border-radius:12px;padding:clamp(16px,2vw,36px);box-shadow:0 20px 55px #01051180}
+.guide h1{font: bold clamp(24px,2.8vw,46px) serif;letter-spacing:.07em;color:#ffdfa0;margin:8px 0 24px}
+.kicker{color:#a8d3e7;letter-spacing:3px;font-size:12px}
+.key{border-top:1px solid #526177;padding:14px 0 5px;color:#98fff1;font-size:17px}
+.guide small{color:#bbcada}
+.board{height:max(94vh,685px);position:relative;max-width:850px;width:100%;margin:auto;background:linear-gradient(90deg,transparent,#0b183c77,transparent)}
+.board svg{position:absolute;width:100%;height:100%;pointer-events:none}
+.board .node{position:absolute;transform:translate(-50%,-50%);width:min(27%,122px);padding:5px 0;border-radius:30px;font-size:15px;box-shadow:0 3px 9px #0005;white-space:nowrap;background:#111f36;border:1px solid #657897;opacity:1}
+.node i{font:20px serif;color:var(--ink,#b6dcfc);vertical-align:middle}
+.n1{--ink:#90ebca}.n2{--ink:#ffda89}.n4{--ink:#e8adff}.n5{--ink:#ff8b78}
+.board .open{border:2px solid #9cfff1;background:#134248;box-shadow:0 0 18px #69fff98c}
+.board .open:hover{background:#29616c}
+.board .here{background:#674623;color:#fff0bf;border-color:#ffe397;box-shadow:0 0 16px #f1b85168}
+.board .past{border-color:#b49a66;color:#f4d6a1}.board .miss{color:#64718b;background:#0b1629;border-color:#293859}.miss i{color:#596778}
+@media(max-width:800px){#atlas{display:block;padding:10px 4px;background-position:24% center}.guide{margin:0 8px;padding:12px}.guide h1{font-size:23px;margin:0 0 8px}.guide p,.guide details,.key{margin:5px 0;padding:0}.guide button{position:absolute;right:23px;top:19px}.board{height:max(670px,75vh)}.board .node{font-size:14px;padding:7px 0}.kicker{display:none}}
+#foes .foe{width:26%;height:94%;top:3%;gap:2px;justify-content:center}
+#foes .foe.lord{width:42%}
+.foe .sprite{position:relative;overflow:hidden;display:block;height:auto;aspect-ratio:1;width:80%;max-height:64%;animation:float 3s infinite alternate ease-in-out}
+#foes .sprite img{position:absolute;width:200%;height:200%;animation:none;filter:none;object-fit:fill}
+#foes .fox0{filter:grayscale(.85) brightness(1.25) contrast(1.07) drop-shadow(0 0 9px #ffe388)}
+#foes .fox1{filter:brightness(.72) saturate(1.4)}
+#foes .hp,#foes .intent{z-index:1;max-width:100%;font-size:clamp(11px,1.22vw,16px);line-height:1.3}
+#foes .intent{border-color:#ec9678}
+#foes .lord .intent{color:#ffdf9c}
+#foes .lord .hp{max-width:310px}
+.speech{font:18px/2 serif;padding:14px;border-left:2px solid #e1b896;background:#070e2066;margin-bottom:14px}
+@media(max-width:760px){#foes .foe{padding:0}#foes .foe>img{height:48%}#foes .sprite{width:min(90%,23vw)}#foes .hp,#foes .intent{padding:2px 0;font-size:11px}.foe .bar{height:3px;margin:1px}}
+#effects:not(:empty){text-align:center;color:#b4ecfa;padding:6px 10px;font-size:13px;background:#162039}
+.card{font-size:14px;overflow-wrap:anywhere}.card small{line-height:1.45}
+@media(max-width:760px){.card{font-size:11px}.card b{line-height:1.3}.card small{font-size:11px}}
+
+dialog .entry b{display:block;float:none;font-size:18px;letter-spacing:2px;margin-bottom:5px}
+dialog .entry small{font-size:14px;line-height:1.6}
+dialog .entry{border-left:3px solid #95cdfc;background:linear-gradient(105deg,#243f60,#132339)}
+dialog .mageEntry{border-color:#e7c073;background:linear-gradient(105deg,#41384a,#17253c)}
+dialog .staffEntry{border-left-color:#c4a1ee}
+.intro{color:#9fe8e4;letter-spacing:1px;margin:16px 0 8px}
+.services{border-top:1px solid #415473;padding-top:8px}
+.burst,.spell{translate:-50% 0}
+#foes .sprite img{filter:url(#clearHaze)}
+.target .intent{color:#fff3b6;border-color:#efbf74}
+@media(max-width:760px){
+ .card{width:31%;min-height:140px;padding:7px}
+ .card small{font-size:12px}.card b{font-size:14px}
+ #cards{gap:7px}dialog{padding:17px}dialog small{font-size:13px}
+ section{min-height:218px}#foes .foe>*{flex-shrink:1;min-height:0}
+ #foes .foe .intent,#foes .foe .hp{flex-shrink:0}
+ #foes .foe>img{object-fit:contain}
+ #foes .sprite{max-height:36%;max-width:78px}
+ nav{position:sticky;top:0;z-index:4}
+}
+@media(max-width:480px){.card{width:48%}#cards{gap:6px}#hero{width:38%}}
+dialog select{background:#192d47;color:white;font:inherit;border:1px solid #6283ad;border-radius:6px;padding:7px} 
+#labMeter,#labVitals,#labHand{padding:9px;background:#0b162b;color:#a5efe3;text-align:center;font-size:14px}
+#labHand{text-align:left;color:#ffdfa4;margin:8px 0;border-left:2px solid #efba72}
+.labbar,.labsettings,.labstats,.labpresets,.labline,.stepper{display:flex;align-items:center;justify-content:space-between;gap:5px}
+.labbar{position:sticky;top:-1px;z-index:2;background:#12223b;border-bottom:1px solid #a58555;padding:6px 0}
+dialog:has(.lab){padding-top:0}
+dialog:has(.lab) h2{margin:15px 0 0}
+.labsettings,.labstats,.labpresets{flex-wrap:wrap;margin:12px 0}
+.labstats input{font:inherit;width:3.5em;background:#0d1d34;color:#fff;padding:6px;border:1px solid #537193;border-radius:5px}
+.labline{padding:11px 5px;border-bottom:1px solid #354561}
+.labline.included{background:#21404d;border-left:3px solid #84d8bf}
+.labline small{display:block;margin-top:3px;line-height:1.5}
+.stepper{flex-shrink:0}.stepper b{min-width:1.5em;text-align:center}
+.stepper button{font-size:19px;width:37px;height:39px;margin:0;padding:0}
+.lab button,#labTools button{margin:2px}
+#labTools button{font-size:13px;padding:7px}
+dialog .dojoEntry{border-color:#79d7bf;background:linear-gradient(105deg,#194649,#152942)}
+@media(max-width:480px){.lab{font-size:13px}.labstats input{width:3.1em}.labline small{font-size:12px}.stepper{gap:2px}.labbar button,.labpresets button{padding:8px 6px}.labline{padding:10px 3px}#labMeter{font-size:12px}}
+
+.n7{--ink:#8bf4ca}
+.board{min-height:770px}
+dialog .row button{min-width:42px}
+@media(max-width:760px){.board{min-height:735px}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="clearHaze"><feComponentTransfer><feFuncA type="linear" slope="1.07" intercept="-0.07"/></feComponentTransfer></filter></svg>
+<img hidden id="moonArt" src="moon.png" alt=""><div id="atlas"></div><main id="arena" hidden><header><strong>✧ 曦色異譚</strong><span id="stage"></span><div><span id="labTools" hidden></span><button id="skipBtn" onclick="skipFight()" style="color:#ffcf9a">跳過戰鬥</button> <button onclick="info()">牌組與紀錄</button> <button onclick="help()">玩法</button></div></header><div hidden id="labMeter"></div>
+<section><img id="scenery" alt="黎可站在月下神社的石臺上"><div id="hero" class="hp"></div><div id="foes"></div></section>
+<nav><span id="ap"></span><div id="hint"></div><div id="actions"></div></nav><div id="effects"></div><div id="cards"></div><footer id="foot"></footer></main><dialog id="box"></dialog>
+<script>
+document.getElementById('atlas').style.backgroundImage='url("'+document.getElementById('moonArt').src+'")'
+</script>
+<script src="battle.js"></script></html>
